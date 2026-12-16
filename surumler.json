@@ -39,6 +39,18 @@
    "file": "apk/Tedyurix-v2.28.0.apk",
    "sha256": "7c4de9d2f41f68fb5788daa5e56c1c60c2702b8d48e5269c3143bc642b095920",
    "size": 934766
+  },
+  {
+   "name": "Tedyurix Kasa",
+   "url": "https://github.com/tedyurixplay/Tedyurix-Guncelleme/tree/main/com.tedyurix.vault",
+   "pkg": "com.tedyurix.vault",
+   "desc": "",
+   "category": "Tedyurix",
+   "ver": "1.8.3",
+   "vc": 81,
+   "file": "apk/TedyurixKasa-v1.8.3.apk",
+   "sha256": "b78f9e7b3afa0558c02bbffa123acbfba183d67ce808f4915bdcef21d970a880",
+   "size": 755076
   }
  ]
 }
