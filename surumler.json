@@ -106,11 +106,11 @@
    "pkg": "com.tedyurix.zikirmatik",
    "desc": "",
    "category": "Tedyurix",
-   "ver": "0.50.7",
-   "vc": 133,
-   "file": "apk/Zikirmatik-v0.50.7.apk",
-   "sha256": "82b3b86a0d8982ec387a37a15b7a337b788d0ccabbcaf35f1d5fedb81f2793c5",
-   "size": 5669613
+   "ver": "0.50.8",
+   "vc": 134,
+   "file": "apk/Zikirmatik-v0.50.8.apk",
+   "sha256": "2e76335a3922e90d3577290586be26cc7a9ff66ec55eb8b8f730d35d188ef09b",
+   "size": 8058332
   }
  ]
 }
