@@ -1,0 +1,44 @@
+{
+ "format": "tedyurix-store",
+ "version": 1,
+ "name": "Tedyurix",
+ "author": "Tedyurix",
+ "apps": [
+  {
+   "name": "ClearTV",
+   "url": "https://github.com/tedyurixplay/Tedyurix-Guncelleme/tree/main/com.cleartv.app",
+   "pkg": "com.cleartv.app",
+   "desc": "",
+   "category": "Tedyurix",
+   "ver": "3.9.4",
+   "vc": 23,
+   "file": "apk/ClearTV-v3.9.4.apk",
+   "sha256": "bef510e312a3e320ce1b970a15b3039051f3cf45aa6ccf1cd6b18aea5c81202f",
+   "size": 165186
+  },
+  {
+   "name": "Nefes",
+   "url": "https://github.com/tedyurixplay/Tedyurix-Guncelleme/tree/main/com.tedyurix.nefes",
+   "pkg": "com.tedyurix.nefes",
+   "desc": "",
+   "category": "Tedyurix",
+   "ver": "2.10.1",
+   "vc": 23,
+   "file": "apk/Nefes-v2.10.1.apk",
+   "sha256": "a0fbfcf4f6995b5f47fda075cec61c82952a711b08c86eb39cb033a3f25a2631",
+   "size": 694129
+  },
+  {
+   "name": "Tedyurix",
+   "url": "https://github.com/tedyurixplay/Tedyurix-Guncelleme/tree/main/com.tedyurix.manager",
+   "pkg": "com.tedyurix.manager",
+   "desc": "",
+   "category": "Tedyurix",
+   "ver": "2.28.0",
+   "vc": 148,
+   "file": "apk/Tedyurix-v2.28.0.apk",
+   "sha256": "7c4de9d2f41f68fb5788daa5e56c1c60c2702b8d48e5269c3143bc642b095920",
+   "size": 934766
+  }
+ ]
+}
