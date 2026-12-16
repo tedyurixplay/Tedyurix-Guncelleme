@@ -99,6 +99,18 @@
    "file": "apk/TedyurixPano-v1.1.1.apk",
    "sha256": "e89406a0a7df3c7e39c2714dd000214256859ac27e127e707615b563a9750fcd",
    "size": 1189174
+  },
+  {
+   "name": "Zikirmatik",
+   "url": "https://github.com/tedyurixplay/Tedyurix-Guncelleme/tree/main/com.tedyurix.zikirmatik",
+   "pkg": "com.tedyurix.zikirmatik",
+   "desc": "",
+   "category": "Tedyurix",
+   "ver": "0.50.7",
+   "vc": 133,
+   "file": "apk/Zikirmatik-v0.50.7.apk",
+   "sha256": "82b3b86a0d8982ec387a37a15b7a337b788d0ccabbcaf35f1d5fedb81f2793c5",
+   "size": 5669613
   }
  ]
 }
