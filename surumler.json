@@ -17,6 +17,18 @@
    "size": 165186
   },
   {
+   "name": "Dosyalar",
+   "url": "https://github.com/tedyurixplay/Tedyurix-Guncelleme/tree/main/com.tedyurix.dosyalar",
+   "pkg": "com.tedyurix.dosyalar",
+   "desc": "",
+   "category": "Tedyurix",
+   "ver": "3.2.3",
+   "vc": 15,
+   "file": "apk/TedyurixDosyalar-v3.2.3.apk",
+   "sha256": "89a470c95bfefeecea72d22629362d706fb789f35d9b9196e36ccaefb2c27784",
+   "size": 8578041
+  },
+  {
    "name": "Nefes",
    "url": "https://github.com/tedyurixplay/Tedyurix-Guncelleme/tree/main/com.tedyurix.nefes",
    "pkg": "com.tedyurix.nefes",
@@ -53,6 +65,18 @@
    "size": 467735
   },
   {
+   "name": "Tedyurix Home",
+   "url": "https://github.com/tedyurixplay/Tedyurix-Guncelleme/tree/main/com.tedyurix.home",
+   "pkg": "com.tedyurix.home",
+   "desc": "",
+   "category": "Tedyurix",
+   "ver": "0.6.4",
+   "vc": 51,
+   "file": "apk/TedyurixHome-v0.6.4.apk",
+   "sha256": "ab0dfacd9cbcf530467a1ea59927c17d0aa0b32de01d2387b03681f26f0324bc",
+   "size": 475935
+  },
+  {
    "name": "Tedyurix Kasa",
    "url": "https://github.com/tedyurixplay/Tedyurix-Guncelleme/tree/main/com.tedyurix.vault",
    "pkg": "com.tedyurix.vault",
@@ -63,6 +87,18 @@
    "file": "apk/TedyurixKasa-v1.8.3.apk",
    "sha256": "b78f9e7b3afa0558c02bbffa123acbfba183d67ce808f4915bdcef21d970a880",
    "size": 755076
+  },
+  {
+   "name": "Tedyurix Pano",
+   "url": "https://github.com/tedyurixplay/Tedyurix-Guncelleme/tree/main/com.tedyurix.pano",
+   "pkg": "com.tedyurix.pano",
+   "desc": "",
+   "category": "Tedyurix",
+   "ver": "1.1.1",
+   "vc": 3,
+   "file": "apk/TedyurixPano-v1.1.1.apk",
+   "sha256": "e89406a0a7df3c7e39c2714dd000214256859ac27e127e707615b563a9750fcd",
+   "size": 1189174
   }
  ]
 }
