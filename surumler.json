@@ -41,6 +41,18 @@
    "size": 934766
   },
   {
+   "name": "Tedyurix Gönder",
+   "url": "https://github.com/tedyurixplay/Tedyurix-Guncelleme/tree/main/com.tedyurix.send",
+   "pkg": "com.tedyurix.send",
+   "desc": "",
+   "category": "Tedyurix",
+   "ver": "2.2.1",
+   "vc": 30,
+   "file": "apk/TedyurixGonder-v2.2.1.apk",
+   "sha256": "581cbd5829c35d1f9eb5b2b815a5382464b5af1ef065d54cfb949a451f32f259",
+   "size": 467735
+  },
+  {
    "name": "Tedyurix Kasa",
    "url": "https://github.com/tedyurixplay/Tedyurix-Guncelleme/tree/main/com.tedyurix.vault",
    "pkg": "com.tedyurix.vault",
