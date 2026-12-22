@@ -101,6 +101,18 @@
    "size": 1189174
   },
   {
+   "name": "Tedyurix Tarayıcı",
+   "url": "https://github.com/tedyurixplay/Tedyurix-Guncelleme/tree/main/com.tedyurix.tarayici",
+   "pkg": "com.tedyurix.tarayici",
+   "desc": "",
+   "category": "Tedyurix",
+   "ver": "1.7.3",
+   "vc": 21,
+   "file": "apk/TedyurixTarayici-v1.7.3.apk",
+   "sha256": "c6a4c4d08066c037a2e77aa0d92e9ba299522c04e2bff82575244cf4cdab0423",
+   "size": 9804797
+  },
+  {
    "name": "Zikirmatik",
    "url": "https://github.com/tedyurixplay/Tedyurix-Guncelleme/tree/main/com.tedyurix.zikirmatik",
    "pkg": "com.tedyurix.zikirmatik",
