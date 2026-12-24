@@ -106,10 +106,10 @@
    "pkg": "com.tedyurix.tarayici",
    "desc": "",
    "category": "Tedyurix",
-   "ver": "1.9.1",
-   "vc": 24,
-   "file": "apk/TedyurixTarayici-v1.9.1.apk",
-   "sha256": "9418bb72fdc9a3c1b6ccaeb781e497584ace144662a87b6465a0e7324ad7a594",
+   "ver": "1.9.2",
+   "vc": 25,
+   "file": "apk/TedyurixTarayici-v1.9.2.apk",
+   "sha256": "309e236c8e3bab7633ad0473ee3672a3b5d75835becdc1bfaedb7938ee926b07",
    "size": 9817206
   },
   {
