@@ -22,11 +22,11 @@
    "pkg": "com.tedyurix.dosyalar",
    "desc": "",
    "category": "Tedyurix",
-   "ver": "3.2.3",
-   "vc": 15,
-   "file": "apk/TedyurixDosyalar-v3.2.3.apk",
-   "sha256": "89a470c95bfefeecea72d22629362d706fb789f35d9b9196e36ccaefb2c27784",
-   "size": 8578041
+   "ver": "3.3.0",
+   "vc": 16,
+   "file": "apk/TedyurixDosyalar-v3.3.0.apk",
+   "sha256": "06be0f1cc3c73887a9fbe9ddd792991329949c1f31c4a2bf2e20bd7361c5b472",
+   "size": 8734467
   },
   {
    "name": "Nefes",
