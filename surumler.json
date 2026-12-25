@@ -58,11 +58,11 @@
    "pkg": "com.tedyurix.send",
    "desc": "",
    "category": "Tedyurix",
-   "ver": "2.2.1",
-   "vc": 30,
-   "file": "apk/TedyurixGonder-v2.2.1.apk",
-   "sha256": "581cbd5829c35d1f9eb5b2b815a5382464b5af1ef065d54cfb949a451f32f259",
-   "size": 467735
+   "ver": "2.3.0",
+   "vc": 31,
+   "file": "apk/TedyurixGonder-v2.3.0.apk",
+   "sha256": "99e313916a41d3a5b7429322233424c545edf4df362cc1ee03a94dfa0b30e9e0",
+   "size": 463639
   },
   {
    "name": "Tedyurix Home",
