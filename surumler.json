@@ -82,10 +82,10 @@
    "pkg": "com.tedyurix.manager",
    "desc": "",
    "category": "Tedyurix",
-   "ver": "2.28.4",
-   "vc": 152,
-   "file": "apk/Tedyurix-v2.28.4.apk",
-   "sha256": "fd4b46259c78f465b5ac75d09f80c3ae3812c42a3d3cdb6de273ba58f2723b9d",
+   "ver": "2.28.5",
+   "vc": 153,
+   "file": "apk/Tedyurix-v2.28.5.apk",
+   "sha256": "6c7566059e189f36250aeb6a28da899248915c43d12deee795d88849acf0caa9",
    "size": 938862
   },
   {
