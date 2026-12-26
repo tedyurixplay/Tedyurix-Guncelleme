@@ -77,6 +77,18 @@
    "size": 934766
   },
   {
+   "name": "Tedyurix Canlı",
+   "url": "https://github.com/tedyurixplay/Tedyurix-Guncelleme/tree/main/com.tedyurix.canli",
+   "pkg": "com.tedyurix.canli",
+   "desc": "",
+   "category": "Tedyurix",
+   "ver": "0.2.0",
+   "vc": 3,
+   "file": "apk/TedyurixCanli-v0.2.0.apk",
+   "sha256": "5ccaca2094f396483a789917d8ea0750fbfc26edf1a7cea8fc8032fc239e0c73",
+   "size": 2177056
+  },
+  {
    "name": "Tedyurix Gönder",
    "url": "https://github.com/tedyurixplay/Tedyurix-Guncelleme/tree/main/com.tedyurix.send",
    "pkg": "com.tedyurix.send",
