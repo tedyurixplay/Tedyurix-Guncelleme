@@ -53,6 +53,18 @@
    "size": 694129
   },
   {
+   "name": "Perde",
+   "url": "https://github.com/tedyurixplay/Tedyurix-Guncelleme/tree/main/com.tedyurix.perde",
+   "pkg": "com.tedyurix.perde",
+   "desc": "",
+   "category": "Tedyurix",
+   "ver": "0.3.0",
+   "vc": 4,
+   "file": "apk/Perde-v0.3.0.apk",
+   "sha256": "11c3560318467988f5de940433a77be597c991958957a5b2358dfa8c1338088e",
+   "size": 5410757
+  },
+  {
    "name": "Tedyurix",
    "url": "https://github.com/tedyurixplay/Tedyurix-Guncelleme/tree/main/com.tedyurix.manager",
    "pkg": "com.tedyurix.manager",
