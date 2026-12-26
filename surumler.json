@@ -29,6 +29,18 @@
    "size": 8742659
   },
   {
+   "name": "Kronometre",
+   "url": "https://github.com/tedyurixplay/Tedyurix-Guncelleme/tree/main/com.tedyurix.kronometre",
+   "pkg": "com.tedyurix.kronometre",
+   "desc": "",
+   "category": "Tedyurix",
+   "ver": "0.1.0",
+   "vc": 1,
+   "file": "apk/Kronometre-v0.1.0.apk",
+   "sha256": "08738147dc8b6f012acdb3fe05d17fed4aa1a0d36d1efed7941fd79609b7bb3a",
+   "size": 751304
+  },
+  {
    "name": "Nefes",
    "url": "https://github.com/tedyurixplay/Tedyurix-Guncelleme/tree/main/com.tedyurix.nefes",
    "pkg": "com.tedyurix.nefes",
