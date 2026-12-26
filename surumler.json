@@ -22,11 +22,11 @@
    "pkg": "com.tedyurix.dosyalar",
    "desc": "",
    "category": "Tedyurix",
-   "ver": "3.6.0",
-   "vc": 19,
-   "file": "apk/TedyurixDosyalar-v3.6.0.apk",
-   "sha256": "5d29620b46f87831056d3f3cd4de653062bb3be4666f3f383fd2c86ecae21d94",
-   "size": 8742659
+   "ver": "3.7.0",
+   "vc": 20,
+   "file": "apk/TedyurixDosyalar-v3.7.0.apk",
+   "sha256": "b5981fbfc98b679145b36331afe7f723b119cda6848cd6f39c960a8a9140dc21",
+   "size": 8763139
   },
   {
    "name": "Girdap",
