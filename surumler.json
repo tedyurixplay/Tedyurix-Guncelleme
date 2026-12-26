@@ -29,6 +29,18 @@
    "size": 8742659
   },
   {
+   "name": "Girdap",
+   "url": "https://github.com/tedyurixplay/Tedyurix-Guncelleme/tree/main/com.tedyurix.girdap",
+   "pkg": "com.tedyurix.girdap",
+   "desc": "",
+   "category": "Tedyurix",
+   "ver": "0.4.0",
+   "vc": 4,
+   "file": "apk/Girdap-v0.4.0.apk",
+   "sha256": "84e587574dfbc9271f22b83cb11385f6a8c40611c6a13c4b998cf73e46567b11",
+   "size": 1889375
+  },
+  {
    "name": "Kronometre",
    "url": "https://github.com/tedyurixplay/Tedyurix-Guncelleme/tree/main/com.tedyurix.kronometre",
    "pkg": "com.tedyurix.kronometre",
