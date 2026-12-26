@@ -82,11 +82,11 @@
    "pkg": "com.tedyurix.manager",
    "desc": "",
    "category": "Tedyurix",
-   "ver": "2.28.3",
-   "vc": 151,
-   "file": "apk/Tedyurix-v2.28.3.apk",
-   "sha256": "afb1e5e871e175e06b1c1829e4f0c6711fa0dc35318499624af4ec778d52dd4a",
-   "size": 934766
+   "ver": "2.28.4",
+   "vc": 152,
+   "file": "apk/Tedyurix-v2.28.4.apk",
+   "sha256": "fd4b46259c78f465b5ac75d09f80c3ae3812c42a3d3cdb6de273ba58f2723b9d",
+   "size": 938862
   },
   {
    "name": "Tedyurix Canlı",
