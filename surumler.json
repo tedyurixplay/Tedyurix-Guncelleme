@@ -70,11 +70,11 @@
    "pkg": "com.tedyurix.perde",
    "desc": "",
    "category": "Tedyurix",
-   "ver": "1.0.0",
-   "vc": 15,
-   "file": "apk/Perde-v1.0.0.apk",
-   "sha256": "169d9d971144aeaf67d5c252fafe4d341e5a025ea735e421f0d6190c6a58189d",
-   "size": 7139395
+   "ver": "1.1.0",
+   "vc": 16,
+   "file": "apk/Perde-v1.1.0.apk",
+   "sha256": "a75c7272a48c189221370ebc6332e9b0bfddf176b79182a26443fd0db89116b0",
+   "size": 7155779
   },
   {
    "name": "Tedyurix",
