@@ -154,11 +154,11 @@
    "pkg": "com.tedyurix.tarayici",
    "desc": "",
    "category": "Tedyurix",
-   "ver": "1.10.1",
-   "vc": 27,
-   "file": "apk/TedyurixTarayici-v1.10.1.apk",
-   "sha256": "e38ad0bcc66d98538001a0b3b80a9bb1e040d664830270cb9935da09219e2a01",
-   "size": 9825398
+   "ver": "1.10.2",
+   "vc": 28,
+   "file": "apk/TedyurixTarayici-v1.10.2.apk",
+   "sha256": "704ab15ae2cecb2a885120d61fdb25ff436da342e72e7d44a2795e34532fe874",
+   "size": 9837686
   },
   {
    "name": "Zikirmatik",
