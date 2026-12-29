@@ -94,10 +94,10 @@
    "pkg": "com.tedyurix.canli",
    "desc": "",
    "category": "Tedyurix",
-   "ver": "0.3.5",
-   "vc": 11,
-   "file": "apk/TedyurixCanli-v0.3.5.apk",
-   "sha256": "90dd27892230edb52be87fec00e270c68acf49b455c0f96b9fe8a33e1c9350ae",
+   "ver": "0.3.6",
+   "vc": 12,
+   "file": "apk/TedyurixCanli-v0.3.6.apk",
+   "sha256": "da1f1f4cdc53cdf947769d9db981a8c465547230f847d289e5c79fee3e42f4f2",
    "size": 2517085
   },
   {
