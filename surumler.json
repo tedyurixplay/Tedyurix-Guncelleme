@@ -94,11 +94,11 @@
    "pkg": "com.tedyurix.canli",
    "desc": "",
    "category": "Tedyurix",
-   "ver": "0.3.1",
-   "vc": 7,
-   "file": "apk/TedyurixCanli-v0.3.1.apk",
-   "sha256": "feb9e197cb06dea9c7f7f0fe7ae329822c22e105ef7208e9c58a463d2fdadfe3",
-   "size": 2279517
+   "ver": "0.3.2",
+   "vc": 8,
+   "file": "apk/TedyurixCanli-v0.3.2.apk",
+   "sha256": "ef0b8c4caa20f356ac43494a5cb4e3f52018951dba062dbdf96c78beeb13a77d",
+   "size": 2283613
   },
   {
    "name": "Tedyurix Gönder",
