@@ -137,6 +137,18 @@
    "size": 755076
   },
   {
+   "name": "Tedyurix Klip",
+   "url": "https://github.com/tedyurixplay/Tedyurix-Guncelleme/tree/main/com.tedyurix.klip",
+   "pkg": "com.tedyurix.klip",
+   "desc": "",
+   "category": "Tedyurix",
+   "ver": "1.1.1",
+   "vc": 4,
+   "file": "apk/TedyurixKlip-v1.1.1.apk",
+   "sha256": "3c652a8b4a1665f9ea069ad1560a25ebc1603644e7d833c8469b54baf732614b",
+   "size": 1107055
+  },
+  {
    "name": "Tedyurix Pano",
    "url": "https://github.com/tedyurixplay/Tedyurix-Guncelleme/tree/main/com.tedyurix.pano",
    "pkg": "com.tedyurix.pano",
