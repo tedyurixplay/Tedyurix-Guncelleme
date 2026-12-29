@@ -34,10 +34,10 @@
    "pkg": "com.tedyurix.girdap",
    "desc": "",
    "category": "Tedyurix",
-   "ver": "0.5.1",
-   "vc": 7,
-   "file": "apk/Girdap-v0.5.1.apk",
-   "sha256": "ae6c5419d73129dc45cffdf8cb9ef66b8657e19c445f9ec7cf420b8a60a97ce9",
+   "ver": "0.5.2",
+   "vc": 8,
+   "file": "apk/Girdap-v0.5.2.apk",
+   "sha256": "2032bc5f3b7b09a13668916417105761763f22cb47c6893ad995fe11ffab1d70",
    "size": 1983583
   },
   {
