@@ -34,11 +34,11 @@
    "pkg": "com.tedyurix.girdap",
    "desc": "",
    "category": "Tedyurix",
-   "ver": "0.4.1",
-   "vc": 5,
-   "file": "apk/Girdap-v0.4.1.apk",
-   "sha256": "639d58c383b438d59137cc7b72427fb9425c1a4b0577a8ec7ebe30e40e03719c",
-   "size": 1889375
+   "ver": "0.5.0",
+   "vc": 6,
+   "file": "apk/Girdap-v0.5.0.apk",
+   "sha256": "0e8e7bab7c4b3e4a11aa5094ceb3436637090ea2dd33fb378f260dd3d6b97840",
+   "size": 1983583
   },
   {
    "name": "Kronometre",
