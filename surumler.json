@@ -77,6 +77,18 @@
    "size": 29405528
   },
   {
+   "name": "Perde Cinsiz",
+   "url": "https://github.com/tedyurixplay/Tedyurix-Guncelleme/tree/main/com.tedyurix.perde.cinsiz",
+   "pkg": "com.tedyurix.perde.cinsiz",
+   "desc": "",
+   "category": "Tedyurix",
+   "ver": "1.17.0",
+   "vc": 57,
+   "file": "apk/PerdeCinsiz-v1.17.0.apk",
+   "sha256": "d84f67fae3d1f595736b3c55efa522e762aa0390539d34dd1f37769cb08001cb",
+   "size": 9520183
+  },
+  {
    "name": "Tedyurix",
    "url": "https://github.com/tedyurixplay/Tedyurix-Guncelleme/tree/main/com.tedyurix.manager",
    "pkg": "com.tedyurix.manager",
